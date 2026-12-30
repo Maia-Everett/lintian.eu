@@ -1,0 +1,15 @@
+_id: 4f7a0cd0-0420-11f2-b844-a34ee82147f2
+name: Junwei
+message: >-
+  Thoughtful wrap-up to the Warcraft III arc—the shift from early
+  pseudo-medieval RTS skirmishes to a multi-continent mythic setting really came
+  together through the exaggerated silhouette readability and high-contrast
+  color palettes of the RoC/TFT era. Whenever people revisit those classic
+  `640x480` / `800x600` 4:3 pre-rendered cinematics and archival screenshots on
+  modern 1080p/4K monitors, standard bicubic scaling or unsharp masks tend to
+  add chalky white ringing halos around bold armor silhouettes, whereas
+  multi-frame temporal restoration keeps dark gradients and painted textures
+  intact. (Disclosure: I work on VideoEnhancer — we tested temporal [old video &
+  archival cutscene restoration](https://videoenhancer.app/video-restoration)
+  against spatial sharpening on low-bitrate 360p/480p footage).
+date: 1798614722
